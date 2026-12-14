@@ -1,5 +1,4 @@
-**# About Me:**
-I am a guy with little too much curiosity....
+"Guy"|I am a guy with little too much curiosity....
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ashish-tiwari-de) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ashish.at.twri@gmail.com) 
