@@ -1,6 +1,5 @@
 # 💫 About Me:
-I am a Master’s student in International Economics and Management at Paderborn University, focusing on Data Science. I currently work as a Developer at Facts Digital AG, where I build AI and analytics solutions to create business value.<br><br><br>💻 What I Do<br><br>Data Science: Build deep learning models and autoencoders using PyTorch.<br><br>Business Analytics: Create interactive Power BI and Streamlit dashboards.<br><br>Data Engineering: Design database schemas and automate pipelines with Python.<br><br>🌟 Interests<br><br>AI Transformation: Translating technical AI solutions into measurable business impact.<br><br><br>Economic Modeling: Forecasting trends using statistical tools like R and Stata.<br><br>🤝 Open for Collaboration<br>I am open to working on Open Source Data Science projects or Streamlit applications.<br><br>💬 Ask Me About<br><br>Time Series: My research on forecasting trend-stationary economic data.<br><br><br>Automation: How I reduced manual work effort by 40% using APIs.<br><br>⚡ Fun Fact<br>I once built a recommendation system that analyzed over 1 million movie ratings.
-
+I am a guy with little too much curiosity....
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ashish-tiwari-de) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ashish.at.twri@gmail.com) 
